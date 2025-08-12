@@ -12,7 +12,7 @@ type NavItems = {
 const navItems: NavItems[] = [
     {
         title: "Q&A Forum",
-        url: "#"
+        url: "qa"
     },
     {
         title: "Alumni Blogs",
@@ -35,7 +35,7 @@ export const Navbar = () => {
 
             <div className='flex items-center max-w-7xl mx-auto justify-between p-6 text-white' >
                 {/* left logo */}
-                <Link href={"#"} className='flex gap-2 items-center ' >
+                <Link href={"/"} className='flex gap-2 items-center ' >
                     <GraduationCapIcon size={30} />
                     <h4 className='text-xl font-semibold' >Alumni Connect</h4>
                 </Link>

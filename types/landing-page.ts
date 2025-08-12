@@ -25,3 +25,7 @@ export type LeaderBoardItem = {
     passout: number;
     badges: Array<string>
 }
+
+export type Tag = {
+    title: string;
+}
